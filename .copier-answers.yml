@@ -1,0 +1,10 @@
+# Changes here will be overwritten by Copier
+_commit: v0.5.1
+_src_path: gl:openscm/copier-basic-python-repository
+email: moeller@iiasa.ac.at
+local_src: true
+name: Tessa Möller
+notebooks: true
+package_manager: pixi
+project_description_short: Climate impacts under overshoot responsibility framework.
+project_url: https://github.com/gaurav-ganti/2026_overshoot_responsibility
