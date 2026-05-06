@@ -141,3 +141,6 @@ dmypy.json
 
 # Mac stuff
 *.DS_Store
+
+# Data (large files, downloaded via notebooks/000_download_data.py)
+data/
